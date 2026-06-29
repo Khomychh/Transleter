@@ -1,0 +1,16 @@
+Мисия_Бога.txt
+Місія_Бога_Крістофер_Райт.docx
+Місія_Бога_Крістофер_Райт.html
+Місія_Бога_Крістофер_Райт.progress.json
+Місія_Бога_Крістофер_Райт.txt
+
+# .gitignore
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.sqlite3
+.idea/
+.vscode/
+*.log
